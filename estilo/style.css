@@ -40,6 +40,10 @@ header button:hover {
     color: white;
 }
 
+header span#burguer {
+    display: none;
+}
+
 #primeira-tela {
     display: flex;
     justify-content: center;

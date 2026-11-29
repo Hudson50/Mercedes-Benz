@@ -1,0 +1,37 @@
+@charset "UTF-8";
+
+/* versao para celular
+
+pequenas telas: ate 600px
+celular: de 600px ate 768px
+tablet: 769px ate 992px
+desktop: 992px de 1200px
+grandes telas: acima de 1200px
+
+*/
+
+
+@media screen and (max-width: 768px) {
+    header {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    header nav{
+        display: none;
+    }
+
+    header nav#menu2 a{
+        padding-right: 5px;
+    }
+
+    header button {
+        display: none;
+    }
+
+    header span#burguer {
+        display: block;
+        color: white;
+        cursor: pointer;
+    }
+}
