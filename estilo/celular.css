@@ -17,11 +17,11 @@ grandes telas: acima de 1200px
         justify-content: space-between;
     }
 
-    header nav{
+    header nav {
         display: none;
     }
 
-    header nav#menu2 a{
+    header nav#menu2 a {
         padding-right: 5px;
     }
 
@@ -33,5 +33,62 @@ grandes telas: acima de 1200px
         display: block;
         color: white;
         cursor: pointer;
+    }
+
+
+    #segunda-tela div#eletric {
+        flex-direction: column;
+    }
+
+    #segunda-tela div#eletric #direita {
+        width: 100%;
+    }
+
+    #segunda-tela #number {
+        flex-direction: column;
+    }
+
+    #segunda-tela #number .esquerdo {
+        width: 100%;
+    }
+
+    #segunda-tela #number .direito {
+        width: 100%;
+    }
+
+    #segunda-tela #number .esquerda img {
+        max-width: 200px;
+    }
+
+    #segunda-tela #number .direita {
+        text-align: justify;
+    }
+
+    #segunda-tela #dna {
+        flex-direction: column;
+        align-items: normal;
+        padding: 0px 20px 20px 20px;
+    }
+
+    #segunda-tela #dna .esquerdo {
+        padding: 0px;
+        width: 80%;
+    }
+
+    #segunda-tela #dna .esquerdo h1 {
+        font-size: clamp(1.5em, 1em + 2vw, 2em);
+    }
+
+    #segunda-tela #dna .esquerdo button:hover {
+        background-color: #6c6c6c;
+        padding: 10px;
+        font-size: 17px;
+        color: black;
+        border: none;
+        transition: background-color 0.2s;
+    }
+
+    #segunda-tela #dna .direito img {
+        display: none;
     }
 }

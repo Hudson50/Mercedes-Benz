@@ -18,6 +18,10 @@ header nav {
     gap: 40px;
 }
 
+header nav#menu2 {
+    display: none;
+}
+
 header nav a {
     font-family: "Ovo";
     color: white;
@@ -55,7 +59,7 @@ header span#burguer {
 
 #primeira-tela h1 {
     font-family: "Ovo";
-    font-size: 64px;
+    font-size: clamp(2rem, 1rem + 3vw, 3.5rem);
     font-weight: normal;
     color: white;
 }
@@ -80,18 +84,20 @@ header span#burguer {
 
 #segunda-tela {
     background-color: black;
+    
 }
 
 #segunda-tela #number {
     color: white;
 }
 
+
 #eletric {
     display: flex;
     gap: 5px;
     padding-top: 180px;
     color: white;
-    
+    padding: 180px 20px 0px 20px;
 }
 
 #eletric img {
@@ -100,6 +106,7 @@ header span#burguer {
 #eletric #esquerda {
     width: 70%;
 }
+
 #eletric #direita {
     display: flex;
     flex-direction: column;
@@ -129,8 +136,7 @@ header span#burguer {
 }
 
 #number img {
-    max-width: 200px;
-    min-width: 10px;
+    width: 100%;
 }
 #number .esquerdo {
     display: flex;
@@ -171,13 +177,20 @@ header span#burguer {
     color: white;
     display: flex;
     align-items: center;
-
+    justify-content: space-between;
 }
 
 #dna>.direito {
+    position: relative;
     display: flex;
+    justify-content: right;
     gap: 20px;
     width: 50%;
+}
+
+#dna .direito img {
+    max-width: 500px;
+    max-height: 500px;
 }
 
 main img {
@@ -185,7 +198,7 @@ main img {
 } 
 
 #dna > .esquerdo {
-    padding: 180px 200px 180px 200px;
+    padding: 180px 200px 180px 100px;
     width: 30%;
 }
 
@@ -214,6 +227,7 @@ main img {
     padding: 10px;
     font-size: 17px;
     color: black;
+    border: none;
 }
 
 
