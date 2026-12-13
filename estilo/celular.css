@@ -46,6 +46,7 @@ grandes telas: acima de 1200px
 
     #segunda-tela #number {
         flex-direction: column;
+        padding: 0px 10px;
     }
 
     #segunda-tela #number .esquerdo {
@@ -57,7 +58,7 @@ grandes telas: acima de 1200px
     }
 
     #segunda-tela #number .esquerda img {
-        max-width: 200px;
+        max-width: 140px;
     }
 
     #segunda-tela #number .direita {
@@ -90,5 +91,22 @@ grandes telas: acima de 1200px
 
     #segunda-tela #dna .direito img {
         display: none;
+    }
+
+    #carros {
+        flex-direction: column;
+    }
+
+    #terceira-tela {
+        padding: 0px;
+    }
+
+    #config {
+    flex-direction: column;
+    align-items: center;
+    }
+
+    footer h1{
+        font-size: 3em;
     }
 }

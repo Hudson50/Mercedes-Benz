@@ -232,7 +232,6 @@ main img {
 
 
 #terceira-tela {
-    height: 1500px;
     color: rgb(221, 218, 218);
     padding: 0px 266px;
     color: black;
@@ -331,8 +330,9 @@ main img {
 
 #config {
     display: flex;
-    gap: 16px;
-    margin-top: 180px;
+    justify-content: center;
+    gap: 50px;
+    margin: 180px 0px 100px 0px;
 }
 
 
@@ -347,7 +347,8 @@ main img {
 
 footer {
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
     background-color: black;
     color: white;
 }
@@ -379,8 +380,6 @@ footer button {
 
 .foot {
     margin-top: 180px;
-    display: flex;
-    justify-content: space-between;
 }
 
 .foot a {
@@ -391,9 +390,13 @@ footer button {
 
 .foot nav {
     display: flex;
-    gap: 50px;
+    gap: 5%;
 }
 footer .conteudo {
     width: 70%;
     padding: 70px 0px;
+}
+
+footer > p {
+    text-align: center;
 }
