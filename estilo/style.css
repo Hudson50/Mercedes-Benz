@@ -3,6 +3,7 @@
 * {
     margin: 0px;
     padding: 0px;
+    box-sizing: border-box;
 }
 
 header {
@@ -198,8 +199,8 @@ main img {
 } 
 
 #dna > .esquerdo {
-    padding: 180px 200px 180px 100px;
-    width: 30%;
+    padding: 30px;
+    width: 50%;
 }
 
 
@@ -233,7 +234,7 @@ main img {
 
 #terceira-tela {
     color: rgb(221, 218, 218);
-    padding: 0px 266px;
+    padding: 30px;
     color: black;
 }
 
@@ -266,6 +267,7 @@ main img {
     margin-top: 64px;
     justify-content: center;
     align-items: center;
+    margin-bottom: 100px;
 }
 
 #carros h2 {
@@ -341,7 +343,7 @@ main img {
     font-family: "Ovo";
     font-weight: normal;
     font-size: 32px;
-    margin-bottom: 6px;
+   
 }
 
 
